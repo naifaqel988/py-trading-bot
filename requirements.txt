@@ -1,5 +1,5 @@
 #### Appserver
-django >= 4.1.2
+django>=4.2.27
 whitenoise >= 6.2.0
 celery[redis] >= 5.2.7
 
@@ -21,3 +21,4 @@ backports.zoneinfo; python_version < '3.9'
 #### Deactivated by default, as it uses a huge amount of memory. Not suitable for Docker.
 # tensorflow
 # keras
+sqlparse>=0.5.4 # not directly required, pinned by Snyk to avoid a vulnerability
